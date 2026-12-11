@@ -1,10 +1,6 @@
 // Copyright (C) 2020 Joseph R. Quinn
 // SPDX-License-Identifier: MIT
 
-#![feature(const_generics)]
-
-#![allow(incomplete_features)]
-
 use std::cmp::PartialOrd;
 use std::ops::{ Add, IndexMut };
 
